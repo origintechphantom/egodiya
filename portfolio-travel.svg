@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Travel essentials portfolio">
+  <rect width="400" height="260" rx="28" fill="#eef2ff" />
+  <rect x="100" y="100" width="180" height="90" rx="22" fill="#0f172a" />
+  <path d="M135 100 V70 H265 V100" stroke="#f97316" stroke-width="14" fill="none" />
+  <rect x="140" y="125" width="70" height="45" rx="14" fill="#2563eb" />
+  <rect x="190" y="125" width="70" height="45" rx="14" fill="#38bdf8" />
+</svg>

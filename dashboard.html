@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard | Egodiya Enterprise</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <img class="logo" src="assets/logo.svg" alt="Egodiya Enterprise logo" />
+          <div>
+            <h1>Admin Dashboard</h1>
+            <p>Manage products, review orders, and keep your store up to date.</p>
+          </div>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html">Storefront</a>
+          <a href="#productsSection">Products</a>
+          <a href="#ordersSection">Orders</a>
+          <button id="logoutButton" class="btn btn-secondary logout-button" type="button">Logout</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container dashboard-container">
+      <section class="section" id="productsSection">
+        <div class="section-header">
+          <h2>Product Management</h2>
+          <p>Add new products, update pricing, and manage inventory images.</p>
+        </div>
+
+        <div class="admin-grid">
+          <div class="admin-card">
+            <h3>Add / Edit Product</h3>
+            <form id="productForm">
+              <input type="hidden" id="productId" />
+              <label>Name</label>
+              <input id="productName" required />
+              <label>Category</label>
+              <input id="productCategory" required />
+              <label>Price (NGN)</label>
+              <input id="productPrice" type="number" min="0" required />
+              <label>Image path</label>
+              <input id="productImage" placeholder="/assets/shoe-1.svg" required />
+              <label>Description</label>
+              <textarea id="productDescription" rows="4" required></textarea>
+              <button class="btn btn-primary" type="submit">Save Product</button>
+              <button class="btn btn-secondary" type="button" id="resetForm">Reset</button>
+            </form>
+            <div id="productMessage" class="checkout-message"></div>
+          </div>
+
+          <div class="admin-card admin-list-card">
+            <h3>Current Products</h3>
+            <div id="productsTable"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="ordersSection">
+        <div class="section-header">
+          <h2>Recent Orders</h2>
+          <p>View all customer orders and payment statuses in one place.</p>
+        </div>
+
+        <div class="admin-card orders-card">
+          <div id="ordersTable"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Egodiya Enterprise. Admin dashboard.</p>
+    </footer>
+
+    <script src="admin.js"></script>
+  </body>
+</html>

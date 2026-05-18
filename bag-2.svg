@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="City tote bag">
+  <rect width="320" height="240" rx="24" fill="#f8fafc" />
+  <path d="M90 190 C90 100 230 100 230 190" fill="#1e293b" />
+  <path d="M100 80 Q160 30 220 80" stroke="#fb923c" stroke-width="16" fill="none" />
+  <rect x="120" y="125" width="80" height="50" rx="16" fill="#94a3b8" />
+  <path d="M136 130 H192" stroke="#fff" stroke-width="8" />
+</svg>

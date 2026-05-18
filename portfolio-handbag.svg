@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Handbag portfolio">
+  <rect width="400" height="260" rx="28" fill="#f8fafc" />
+  <rect x="90" y="80" width="220" height="120" rx="32" fill="#0f172a" />
+  <path d="M110 80 Q200 20 290 80" stroke="#fb923c" stroke-width="18" fill="none" />
+  <rect x="140" y="120" width="120" height="60" rx="18" fill="#475569" />
+</svg>

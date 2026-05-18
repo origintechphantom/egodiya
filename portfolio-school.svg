@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="School shoes portfolio">
+  <rect width="400" height="260" rx="28" fill="#ffffff" />
+  <path d="M80 200 Q140 110 240 140 Q320 170 340 210 Q320 230 260 230 Q180 230 120 210" fill="#1d4ed8" />
+  <path d="M110 170 Q190 120 250 150" stroke="#fff" stroke-width="16" fill="none" />
+  <circle cx="190" cy="210" r="10" fill="#fff" />
+</svg>

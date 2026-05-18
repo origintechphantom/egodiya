@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" role="img" aria-label="Egodiya storefront hero">
+  <defs>
+    <linearGradient id="heroGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#334155" />
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="600" rx="40" fill="url(#heroGrad)" />
+  <circle cx="230" cy="320" r="140" fill="#f97316" opacity="0.95" />
+  <ellipse cx="620" cy="390" rx="220" ry="120" fill="#fbbf24" opacity="0.8" />
+  <rect x="450" y="160" width="280" height="340" rx="40" fill="#fff" opacity="0.9" />
+  <rect x="520" y="200" width="120" height="220" rx="30" fill="#0f172a" />
+  <path d="M540 420 Q560 470 600 450" stroke="#fff" stroke-width="18" fill="none" stroke-linecap="round" />
+  <text x="80" y="100" fill="#fff" font-family="Inter, sans-serif" font-size="48">The best in shoes, bags,</text>
+  <text x="80" y="170" fill="#fff" font-family="Inter, sans-serif" font-size="48">and travel accessories.</text>
+</svg>

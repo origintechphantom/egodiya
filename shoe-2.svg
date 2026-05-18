@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Fashion slippers">
+  <rect width="320" height="240" rx="24" fill="#f8fafc" />
+  <path d="M80 170 Q130 110 200 130 Q260 150 250 190 Q210 215 150 215 Q120 200 80 170" fill="#fb923c" />
+  <path d="M110 140 Q170 100 230 130" stroke="#ffffff" stroke-width="18" fill="none" stroke-linecap="round" />
+  <path d="M120 160 Q175 140 245 165" stroke="#fff" stroke-width="16" fill="none" stroke-linecap="round" />
+</svg>

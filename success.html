@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payment Success | Egodiya Enterprise</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <img class="logo" src="assets/logo.svg" alt="Egodiya Enterprise logo" />
+          <div>
+            <h1>Egodiya Enterprise</h1>
+            <p>Payment verification and order confirmation</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Order Confirmation</h2>
+          <p id="statusText">Checking payment status...</p>
+        </div>
+        <div class="cart-card">
+          <p id="orderInfo"></p>
+          <p id="verifyMessage"></p>
+          <a class="btn btn-primary" href="index.html">Return to shop</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Egodiya Enterprise.</p>
+    </footer>
+
+    <script>
+      const query = new URLSearchParams(window.location.search);
+      const reference = query.get('reference');
+      const statusText = document.getElementById('statusText');
+      const orderInfo = document.getElementById('orderInfo');
+      const verifyMessage = document.getElementById('verifyMessage');
+
+      if (!reference) {
+        statusText.textContent = 'No order reference was provided.';
+        verifyMessage.textContent = 'Please return to the shop and place your order again.';
+      } else {
+        fetch(`/api/verify?reference=${encodeURIComponent(reference)}`)
+          .then((res) => res.json())
+          .then((data) => {
+            if (data.success && data.verified) {
+              statusText.textContent = 'Payment verified successfully!';
+              orderInfo.textContent = `Order ID: ${reference}. Thank you for ordering with Egodiya Enterprise.`;
+            } else if (data.success && !data.verified) {
+              statusText.textContent = 'Payment is pending or not yet confirmed.';
+              verifyMessage.textContent = data.message || 'If payment completed, please wait a few moments and refresh this page.';
+            } else {
+              statusText.textContent = 'Unable to verify payment at this time.';
+              verifyMessage.textContent = data.message || 'Please contact support to confirm your order.';
+            }
+          })
+          .catch(() => {
+            statusText.textContent = 'Error verifying payment.';
+            verifyMessage.textContent = 'Please refresh or contact support if you think payment was completed.';
+          });
+      }
+    </script>
+  </body>
+</html>

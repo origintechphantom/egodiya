@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Classic school shoe">
+  <rect width="320" height="240" rx="24" fill="#eef2ff" />
+  <path d="M60 180 Q90 120 180 120 Q250 120 270 180" fill="#1e40af" />
+  <path d="M55 180 Q130 90 220 90 Q280 90 300 140 L280 180" fill="#3b82f6" />
+  <path d="M120 130 L200 130" stroke="#fff" stroke-width="16" stroke-linecap="round" />
+  <circle cx="120" cy="175" r="8" fill="#fff" />
+  <circle cx="200" cy="175" r="8" fill="#fff" />
+</svg>

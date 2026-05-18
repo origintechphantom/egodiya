@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Leather handbag">
+  <rect width="320" height="240" rx="24" fill="#f1f5f9" />
+  <rect x="70" y="60" width="180" height="130" rx="30" fill="#0f172a" />
+  <path d="M90 60 Q120 20 200 60" stroke="#f97316" stroke-width="16" fill="none" />
+  <rect x="118" y="110" width="84" height="56" rx="16" fill="#475569" />
+  <circle cx="160" cy="138" r="10" fill="#fbbf24" />
+</svg>

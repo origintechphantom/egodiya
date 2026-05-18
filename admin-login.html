@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Login | Egodiya Enterprise</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <img class="logo" src="assets/logo.svg" alt="Egodiya Enterprise logo" />
+          <div>
+            <h1>Admin Login</h1>
+            <p>Secure access to your Egodiya product dashboard.</p>
+          </div>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html">Storefront</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="section">
+        <div class="login-card">
+          <h2>Enter your admin password</h2>
+          <form id="loginForm" class="login-form">
+            <label for="adminPassword">Admin Password</label>
+            <input id="adminPassword" type="password" placeholder="••••••••" required />
+            <button class="btn btn-primary" type="submit">Login</button>
+          </form>
+          <p class="auth-note">Use the password from your `.env` file as `ADMIN_PASSWORD`.</p>
+          <div id="loginMessage" class="checkout-message"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Egodiya Enterprise.</p>
+    </footer>
+
+    <script src="login.js"></script>
+  </body>
+</html>

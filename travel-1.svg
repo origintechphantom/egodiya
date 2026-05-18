@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Travel box set">
+  <rect width="320" height="240" rx="24" fill="#eff6ff" />
+  <rect x="50" y="80" width="210" height="100" rx="20" fill="#475569" />
+  <rect x="70" y="90" width="170" height="80" rx="16" fill="#0f172a" />
+  <path d="M65 100 H255" stroke="#f97316" stroke-width="10" />
+  <path d="M120 100 V150" stroke="#fbbf24" stroke-width="10" />
+  <circle cx="160" cy="145" r="10" fill="#fff" />
+</svg>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Egodiya Enterprise</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <img class="logo" src="assets/logo.svg" alt="Egodiya Enterprise logo" />
+          <div>
+            <h1>Egodiya Enterprise</h1>
+            <p>Stylish shoes, bags, travel boxes, and fashionable slippers in NGN.</p>
+          </div>
+        </div>
+        <nav class="nav-links">
+          <a href="#products">Shop</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#contact">Contact</a>
+          <a href="dashboard.html">Dashboard</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero container">
+      <div class="hero-text">
+        <h2>Egodiya Enterprise: Premium fashion in NGN.</h2>
+        <p>Discover top-quality shoes, handbags, travel boxes, school shoes, and stylish slippers made for everyday wear.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">Start Shopping</a>
+          <a class="btn btn-secondary" href="#portfolio">Our Portfolio</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="assets/hero.svg" alt="Egodiya storefront hero" />
+      </div>
+    </section>
+
+    <section class="section feature-section">
+      <div class="container feature-grid">
+        <article class="feature-card">
+          <h3>Built for Nigerian shoppers</h3>
+          <p>Shop with confidence using NGN pricing, local delivery-ready products, and trusted online payment.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Designed for everyday style</h3>
+          <p>Choose from school shoes, slippers, handbags, and travel essentials that match your life.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Safe checkout</h3>
+          <p>Pay securely with Paystack or select Cash on Delivery for extra convenience.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section-header">
+          <h2>Shop our collection</h2>
+          <p>Choose your items and checkout securely with online payment in Naira.</p>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <section class="section cart-section">
+      <div class="container cart-wrapper">
+        <div class="cart-card">
+          <h3>Your Cart</h3>
+          <div id="cartItems" class="cart-items"></div>
+          <div class="cart-summary">
+            <p>Total: <strong id="cartTotal">NGN 0</strong></p>
+          </div>
+        </div>
+
+        <div class="cart-card checkout-card">
+          <h3>Checkout</h3>
+          <form id="checkoutForm">
+            <label>Full name</label>
+            <input type="text" id="customerName" placeholder="Jane Doe" required />
+            <label>Email</label>
+            <input type="email" id="customerEmail" placeholder="email@example.com" required />
+            <label>Phone</label>
+            <input type="tel" id="customerPhone" placeholder="08012345678" required />
+            <label>Delivery address</label>
+            <textarea id="customerAddress" rows="3" placeholder="Delivery address" required></textarea>
+            <label>Payment method</label>
+            <select id="paymentMethod">
+              <option value="paystack">Paystack (Online payment NGN)</option>
+              <option value="cod">Cash on Delivery</option>
+            </select>
+            <button type="submit" class="btn btn-primary">Place Order</button>
+            <div id="checkoutMessage" class="checkout-message"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Portfolio</h2>
+          <p>See recent collections and stylish combinations for shoes, bags, and travel essentials.</p>
+        </div>
+        <div class="portfolio-grid">
+          <article class="portfolio-card">
+            <img src="assets/portfolio-school.svg" alt="School shoes collection" />
+            <h4>School Shoes Collection</h4>
+            <p>Durable and polished shoes built for students and classroom wear.</p>
+          </article>
+          <article class="portfolio-card">
+            <img src="assets/portfolio-handbag.svg" alt="Handbags" />
+            <h4>Hand Bag Style</h4>
+            <p>Elegant handbags that combine fashion with strong everyday carry.</p>
+          </article>
+          <article class="portfolio-card">
+            <img src="assets/portfolio-travel.svg" alt="Travel boxes" />
+            <h4>Travel Box Essentials</h4>
+            <p>Reliable travel boxes that keep your items safe and look professional.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-card">
+        <h3>Contact Egodiya Enterprise</h3>
+        <p>Orders and customer care support are available via email and phone.</p>
+        <ul>
+          <li>Email: hello@egodiya.com</li>
+          <li>Phone: 080 1234 5678</li>
+          <li>Currency: NGN (Naira)</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Egodiya Enterprise. All rights reserved.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
